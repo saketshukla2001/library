@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141725604004",
+    "project_id": "mahaabhyasika-61eb5",
+    "storage_bucket": "mahaabhyasika-61eb5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141725604004:android:2ddc2502144cd0dcc3ee31",
+        "android_client_info": {
+          "package_name": "com.app.mahaabhyasika"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzXM4IseU61_XZR6TliVsKnp61vD7V_j4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
